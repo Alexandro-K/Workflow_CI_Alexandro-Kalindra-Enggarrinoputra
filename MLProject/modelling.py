@@ -28,7 +28,6 @@ if __name__ == "__main__":
             sk_model=model,
             artifact_path="model",
             input_example=input_example,
-            skops_trusted_types=["sklearn.tree._tree.Tree"]
         )
 
         accuracy = model.score(X, y)
